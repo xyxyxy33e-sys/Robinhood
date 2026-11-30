@@ -140,3 +140,10 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-11-25,ORCL,buy,9.927712,103.8900,1031.39,v3 daily reversal: entry,0.52
 2026-11-27,HOOD,sell,15.300318,67.9200,1039.20,v3 daily reversal: exit,0.52
 2026-11-27,CRWD,buy,4.943833,217.2100,1073.85,v3 daily reversal: entry,0.54
+2026-11-30,UNH,sell,2.980022,355.0500,1058.06,v3 daily reversal: exit,0.53
+2026-11-30,MU,sell,1.649429,690.3400,1138.67,v3 daily reversal: exit,0.57
+2026-11-30,CRWD,sell,4.943833,235.1290,1162.44,v3 daily reversal: exit,0.58
+2026-11-30,COIN,buy,0.488885,103.9100,50.80,v3 daily reversal: resize,0.03
+2026-11-30,MSFT,buy,2.273539,486.1100,1105.19,v3 daily reversal: entry,0.55
+2026-11-30,NOW,buy,12.194527,90.6300,1105.19,v3 daily reversal: entry,0.55
+2026-11-30,AMZN,buy,4.281525,258.1300,1105.19,v3 daily reversal: entry,0.55

@@ -1,0 +1,283 @@
+{
+  "effective": "2026-11-30",
+  "strategy": "v3 daily reversal",
+  "cash_target": 0.02,
+  "min_leg": 50.0,
+  "cost_bps": 5.0,
+  "targets": {
+    "AMD": 0.1225,
+    "COIN": 0.1225,
+    "AVGO": 0.1225,
+    "ANET": 0.1225,
+    "ORCL": 0.1225,
+    "MSFT": 0.1225,
+    "NOW": 0.1225,
+    "AMZN": 0.1225
+  },
+  "meta": {
+    "MSFT": {
+      "sector": "Software",
+      "thesis": "Reversal pick 2026-11-30: rank 3 of 29, avg -2.4% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    "NOW": {
+      "sector": "Software",
+      "thesis": "Reversal pick 2026-11-30: rank 7 of 29, avg +0.4% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    "AMZN": {
+      "sector": "Consumer / Cloud",
+      "thesis": "Reversal pick 2026-11-30: rank 8 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
+    }
+  },
+  "ranking": [
+    {
+      "symbol": "AMD",
+      "score": -10.52,
+      "r5": 0.69,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "COIN",
+      "score": -4.563,
+      "r5": 1.913,
+      "sector": "Crypto / Brokerage"
+    },
+    {
+      "symbol": "MSFT",
+      "score": -2.394,
+      "r5": 0.198,
+      "sector": "Software"
+    },
+    {
+      "symbol": "AVGO",
+      "score": -2.044,
+      "r5": 6.546,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "ANET",
+      "score": -0.308,
+      "r5": 8.659,
+      "sector": "Networking"
+    },
+    {
+      "symbol": "ORCL",
+      "score": -0.202,
+      "r5": 9.141,
+      "sector": "Software / Cloud"
+    },
+    {
+      "symbol": "NOW",
+      "score": 0.382,
+      "r5": 3.406,
+      "sector": "Software"
+    },
+    {
+      "symbol": "AMZN",
+      "score": 0.484,
+      "r5": 4.447,
+      "sector": "Consumer / Cloud"
+    },
+    {
+      "symbol": "XOM",
+      "score": 0.487,
+      "r5": 0.909,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "JPM",
+      "score": 0.619,
+      "r5": 3.763,
+      "sector": "Financials"
+    },
+    {
+      "symbol": "AAPL",
+      "score": 0.94,
+      "r5": 2.813,
+      "sector": "Consumer Hardware"
+    },
+    {
+      "symbol": "LLY",
+      "score": 1.575,
+      "r5": 3.46,
+      "sector": "Pharmaceuticals"
+    },
+    {
+      "symbol": "MU",
+      "score": 1.701,
+      "r5": 16.174,
+      "sector": "Memory"
+    },
+    {
+      "symbol": "VRT",
+      "score": 1.933,
+      "r5": 12.773,
+      "sector": "Datacenter Power"
+    },
+    {
+      "symbol": "UNH",
+      "score": 2.015,
+      "r5": 4.462,
+      "sector": "Managed Care"
+    },
+    {
+      "symbol": "SHOP",
+      "score": 2.138,
+      "r5": 10.617,
+      "sector": "E-commerce"
+    },
+    {
+      "symbol": "HOOD",
+      "score": 3.155,
+      "r5": 11.501,
+      "sector": "Brokerage"
+    },
+    {
+      "symbol": "NVDA",
+      "score": 3.404,
+      "r5": 21.194,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "CRWD",
+      "score": 3.579,
+      "r5": 2.408,
+      "sector": "Cybersecurity"
+    },
+    {
+      "symbol": "CRM",
+      "score": 3.643,
+      "r5": 7.204,
+      "sector": "Software"
+    },
+    {
+      "symbol": "TSM",
+      "score": 4.124,
+      "r5": 14.311,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "V",
+      "score": 4.813,
+      "r5": 6.635,
+      "sector": "Payments"
+    },
+    {
+      "symbol": "NFLX",
+      "score": 5.129,
+      "r5": 8.402,
+      "sector": "Streaming"
+    },
+    {
+      "symbol": "META",
+      "score": 5.886,
+      "r5": 12.646,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 6.681,
+      "r5": 11.006,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "APP",
+      "score": 8.336,
+      "r5": 17.342,
+      "sector": "Ad Tech"
+    },
+    {
+      "symbol": "PLTR",
+      "score": 9.504,
+      "r5": 17.205,
+      "sector": "Software"
+    },
+    {
+      "symbol": "TSLA",
+      "score": 10.818,
+      "r5": 19.584,
+      "sector": "Autos / Energy"
+    },
+    {
+      "symbol": "NET",
+      "score": 14.049,
+      "r5": 20.905,
+      "sector": "Cloud / Edge"
+    }
+  ],
+  "executed": {
+    "date": "2026-11-30",
+    "nav": 9021.94,
+    "trades": [
+      {
+        "date": "2026-11-30",
+        "symbol": "UNH",
+        "side": "sell",
+        "shares": "2.980022",
+        "price": "355.0500",
+        "notional": "1058.06",
+        "cost": "0.53",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "MU",
+        "side": "sell",
+        "shares": "1.649429",
+        "price": "690.3400",
+        "notional": "1138.67",
+        "cost": "0.57",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "CRWD",
+        "side": "sell",
+        "shares": "4.943833",
+        "price": "235.1290",
+        "notional": "1162.44",
+        "cost": "0.58",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "COIN",
+        "side": "buy",
+        "shares": "0.488885",
+        "price": "103.9100",
+        "notional": "50.80",
+        "cost": "0.03",
+        "reason": "v3 daily reversal: resize"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "MSFT",
+        "side": "buy",
+        "shares": "2.273539",
+        "price": "486.1100",
+        "notional": "1105.19",
+        "cost": "0.55",
+        "reason": "v3 daily reversal: entry"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "NOW",
+        "side": "buy",
+        "shares": "12.194527",
+        "price": "90.6300",
+        "notional": "1105.19",
+        "cost": "0.55",
+        "reason": "v3 daily reversal: entry"
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "AMZN",
+        "side": "buy",
+        "shares": "4.281525",
+        "price": "258.1300",
+        "notional": "1105.19",
+        "cost": "0.55",
+        "reason": "v3 daily reversal: entry"
+      }
+    ]
+  }
+}
