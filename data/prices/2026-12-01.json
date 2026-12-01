@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "source": "robinhood get_equity_quotes last_trade_price (regular-session close, 20:59:59 UTC)",
+  "closes": {
+    "SPY": 739.13, "AAPL": 351.21, "AMD": 463.8, "AMZN": 262.52, "ANET": 195.69,
+    "APP": 427.86, "AVGO": 342.35, "COIN": 109.6, "CRM": 194.545, "CRWD": 232.94,
+    "GOOGL": 299.97, "HOOD": 73.87, "JPM": 324.285, "LLY": 1378.58, "META": 648.06,
+    "MSFT": 475.58, "MU": 732.0, "NET": 332.65, "NFLX": 61.01, "NOW": 90.575,
+    "NVDA": 156.635, "ORCL": 109.19, "PLTR": 180.64, "SHOP": 140.9, "TSLA": 424.99,
+    "TSM": 378.04, "UNH": 350.74, "V": 425.2, "VRT": 202.77, "XOM": 162.17
+  }
+}

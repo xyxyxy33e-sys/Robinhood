@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 232.64,
+  "cash": 178.85,
   "positions": [
     {
       "symbol": "COIN",
@@ -25,33 +25,17 @@
       "thesis": "Reversal pick 2026-11-23: rank 2 of 29, avg -15.0% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
-      "symbol": "AVGO",
-      "shares": 3.406742,
-      "cost_basis": 313.54,
-      "target_weight": 0.1225,
-      "sector": "Semiconductors",
-      "thesis": "Reversal pick 2026-11-23: rank 6 of 29, avg -9.4% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "ANET",
-      "shares": 5.991418,
-      "cost_basis": 178.28,
-      "target_weight": 0.1225,
-      "sector": "Networking",
-      "thesis": "Reversal pick 2026-11-23: rank 7 of 29, avg -8.4% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
       "symbol": "ORCL",
-      "shares": 9.927712,
-      "cost_basis": 103.89,
+      "shares": 10.430047,
+      "cost_basis": 104.1453,
       "target_weight": 0.1225,
       "sector": "Software / Cloud",
       "thesis": "Reversal pick 2026-11-25: rank 5 of 29, avg -10.9% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "MSFT",
-      "shares": 2.273539,
-      "cost_basis": 486.11,
+      "shares": 2.394675,
+      "cost_basis": 485.5774,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-11-30: rank 3 of 29, avg -2.4% over 4-8 sessions. Held while in the 12 most oversold."
@@ -71,6 +55,22 @@
       "target_weight": 0.1225,
       "sector": "Consumer / Cloud",
       "thesis": "Reversal pick 2026-11-30: rank 8 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "AAPL",
+      "shares": 3.242675,
+      "cost_basis": 351.21,
+      "target_weight": 0.1225,
+      "sector": "Consumer Hardware",
+      "thesis": "Reversal pick 2026-12-01: rank 3 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "LLY",
+      "shares": 0.826111,
+      "cost_basis": 1378.58,
+      "target_weight": 0.1225,
+      "sector": "Pharmaceuticals",
+      "thesis": "Reversal pick 2026-12-01: rank 4 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,
