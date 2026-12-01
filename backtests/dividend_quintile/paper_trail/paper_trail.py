@@ -73,7 +73,16 @@ def get_live_prices(tickers):
     if stale:
         print("WARNING stale prices (no bars for >3 days, possibly delisted/acquired), using last known:",
               {t: str(last_valid[t].date()) for t in stale})
-    return filled.iloc[-1].to_dict(), asof
+    prices = filled.iloc[-1].to_dict()
+    # names with no bars at all in the last month (delisted/acquired): fall back to the last known close
+    missing = [t for t in close.columns if not (prices.get(t) == prices.get(t))]
+    if missing:
+        older = yf.download(missing, period="1y", auto_adjust=False, progress=False, threads=True)["Close"].ffill()
+        for t in missing:
+            if t in older.columns and older[t].notna().any():
+                prices[t] = float(older[t].dropna().iloc[-1])
+                print(f"WARNING stale price for {t}: last known {prices[t]:.2f} on {older[t].last_valid_index().date()}")
+    return prices, asof
 
 
 def target_list():
@@ -146,6 +155,10 @@ def do_rebalance():
     prices, price_asof = get_live_prices(all_relevant)
 
     pre_value = portfolio_value(state, prices)
+    bad = [t for t in state["shares"] if not (prices.get(t) == prices.get(t))]
+    if not (pre_value == pre_value) or bad:
+        print(f"ABORT rebalance: no usable price for {bad or 'portfolio total'}; state left unchanged.")
+        return
 
     rows = []
     # sell everything not in the new target list
