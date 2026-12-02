@@ -153,3 +153,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-01,ORCL,buy,0.502335,109.1900,54.85,v3 daily reversal: resize,0.03
 2026-12-01,AAPL,buy,3.242675,351.2100,1138.86,v3 daily reversal: entry,0.57
 2026-12-01,LLY,buy,0.826111,1378.5800,1138.86,v3 daily reversal: entry,0.57
+2026-12-02,AMD,sell,2.513913,457.8400,1150.97,v3 daily reversal: exit,0.58
+2026-12-02,CRM,buy,5.908319,192.0800,1134.87,v3 daily reversal: entry,0.57
