@@ -1,0 +1,210 @@
+{
+  "effective": "2026-12-03",
+  "strategy": "v3 daily reversal",
+  "cash_target": 0.02,
+  "min_leg": 50.0,
+  "cost_bps": 5.0,
+  "targets": {
+    "COIN": 0.1225,
+    "MSFT": 0.1225,
+    "CRM": 0.1225,
+    "NOW": 0.1225,
+    "AAPL": 0.1225,
+    "LLY": 0.1225,
+    "ORCL": 0.1225,
+    "AMZN": 0.1225
+  },
+  "meta": {},
+  "ranking": [
+    {
+      "symbol": "COIN",
+      "score": -6.947,
+      "r5": -6.083,
+      "sector": "Crypto / Brokerage"
+    },
+    {
+      "symbol": "MSFT",
+      "score": -4.98,
+      "r5": -4.664,
+      "sector": "Software"
+    },
+    {
+      "symbol": "CRM",
+      "score": -4.147,
+      "r5": -7.264,
+      "sector": "Software"
+    },
+    {
+      "symbol": "NOW",
+      "score": -3.788,
+      "r5": -4.796,
+      "sector": "Software"
+    },
+    {
+      "symbol": "AAPL",
+      "score": -1.509,
+      "r5": -2.476,
+      "sector": "Consumer Hardware"
+    },
+    {
+      "symbol": "LLY",
+      "score": 0.631,
+      "r5": -0.104,
+      "sector": "Pharmaceuticals"
+    },
+    {
+      "symbol": "ORCL",
+      "score": 0.659,
+      "r5": 3.648,
+      "sector": "Software / Cloud"
+    },
+    {
+      "symbol": "JPM",
+      "score": 1.273,
+      "r5": 1.267,
+      "sector": "Financials"
+    },
+    {
+      "symbol": "XOM",
+      "score": 1.619,
+      "r5": 2.023,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "NVDA",
+      "score": 1.631,
+      "r5": 0.763,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "NFLX",
+      "score": 1.652,
+      "r5": 0.606,
+      "sector": "Streaming"
+    },
+    {
+      "symbol": "AMZN",
+      "score": 3.23,
+      "r5": 5.88,
+      "sector": "Consumer / Cloud"
+    },
+    {
+      "symbol": "V",
+      "score": 3.298,
+      "r5": 1.311,
+      "sector": "Payments"
+    },
+    {
+      "symbol": "META",
+      "score": 5.103,
+      "r5": 2.872,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "UNH",
+      "score": 5.757,
+      "r5": 4.869,
+      "sector": "Managed Care"
+    },
+    {
+      "symbol": "SHOP",
+      "score": 6.085,
+      "r5": 5.7,
+      "sector": "E-commerce"
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 6.101,
+      "r5": 6.808,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "APP",
+      "score": 6.718,
+      "r5": 5.802,
+      "sector": "Ad Tech"
+    },
+    {
+      "symbol": "TSM",
+      "score": 8.983,
+      "r5": 9.846,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "HOOD",
+      "score": 11.434,
+      "r5": 11.326,
+      "sector": "Brokerage"
+    },
+    {
+      "symbol": "TSLA",
+      "score": 12.2,
+      "r5": 11.734,
+      "sector": "Autos / Energy"
+    },
+    {
+      "symbol": "AVGO",
+      "score": 12.335,
+      "r5": 14.436,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "PLTR",
+      "score": 13.919,
+      "r5": 11.031,
+      "sector": "Software"
+    },
+    {
+      "symbol": "AMD",
+      "score": 15.615,
+      "r5": 20.731,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "VRT",
+      "score": 17.137,
+      "r5": 18.583,
+      "sector": "Datacenter Power"
+    },
+    {
+      "symbol": "ANET",
+      "score": 17.95,
+      "r5": 22.643,
+      "sector": "Networking"
+    },
+    {
+      "symbol": "MU",
+      "score": 20.18,
+      "r5": 26.764,
+      "sector": "Memory"
+    },
+    {
+      "symbol": "CRWD",
+      "score": 26.351,
+      "r5": 29.694,
+      "sector": "Cybersecurity"
+    },
+    {
+      "symbol": "NET",
+      "score": 30.523,
+      "r5": 31.907,
+      "sector": "Cloud / Edge"
+    }
+  ],
+  "executed": {
+    "date": "2026-12-03",
+    "nav": 9002.92,
+    "trades": [
+      {
+        "date": "2026-12-03",
+        "symbol": "COIN",
+        "side": "buy",
+        "shares": "0.683465",
+        "price": "97.4300",
+        "notional": "66.59",
+        "cost": "0.03",
+        "reason": "v3 daily reversal: resize"
+      }
+    ]
+  }
+}
