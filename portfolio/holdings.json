@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 127.18,
+  "cash": 229.41,
   "positions": [
     {
       "symbol": "COIN",
@@ -18,8 +18,8 @@
     },
     {
       "symbol": "ORCL",
-      "shares": 10.430047,
-      "cost_basis": 104.1453,
+      "shares": 10.97858,
+      "cost_basis": 103.8113,
       "target_weight": 0.1225,
       "sector": "Software / Cloud",
       "thesis": "Reversal pick 2026-11-25: rank 5 of 29, avg -10.9% over 4-8 sessions. Held while in the 12 most oversold."
@@ -50,19 +50,11 @@
     },
     {
       "symbol": "AAPL",
-      "shares": 3.242675,
+      "shares": 3.095173,
       "cost_basis": 351.21,
       "target_weight": 0.1225,
       "sector": "Consumer Hardware",
       "thesis": "Reversal pick 2026-12-01: rank 3 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "LLY",
-      "shares": 0.826111,
-      "cost_basis": 1378.58,
-      "target_weight": 0.1225,
-      "sector": "Pharmaceuticals",
-      "thesis": "Reversal pick 2026-12-01: rank 4 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "CRM",
@@ -71,6 +63,14 @@
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 7.718171,
+      "cost_basis": 138.63,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-04: rank 3 of 29, avg -10.2% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,
