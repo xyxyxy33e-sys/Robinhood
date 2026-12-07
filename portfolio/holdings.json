@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 229.41,
+  "cash": 141.85,
   "positions": [
     {
       "symbol": "COIN",
@@ -34,27 +34,11 @@
     },
     {
       "symbol": "NOW",
-      "shares": 12.194527,
-      "cost_basis": 90.63,
+      "shares": 12.840152,
+      "cost_basis": 90.2707,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-11-30: rank 7 of 29, avg +0.4% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "AMZN",
-      "shares": 4.281525,
-      "cost_basis": 258.13,
-      "target_weight": 0.1225,
-      "sector": "Consumer / Cloud",
-      "thesis": "Reversal pick 2026-11-30: rank 8 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "AAPL",
-      "shares": 3.095173,
-      "cost_basis": 351.21,
-      "target_weight": 0.1225,
-      "sector": "Consumer Hardware",
-      "thesis": "Reversal pick 2026-12-01: rank 3 of 29, avg +0.5% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "CRM",
@@ -66,11 +50,27 @@
     },
     {
       "symbol": "NVDA",
-      "shares": 7.718171,
-      "cost_basis": 138.63,
+      "shares": 8.194169,
+      "cost_basis": 138.1763,
       "target_weight": 0.1225,
       "sector": "Semiconductors",
       "thesis": "Reversal pick 2026-12-04: rank 3 of 29, avg -10.2% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "TSLA",
+      "shares": 2.912302,
+      "cost_basis": 368.08,
+      "target_weight": 0.1225,
+      "sector": "Autos / Energy",
+      "thesis": "Reversal pick 2026-12-07: rank 4 of 29, avg -8.0% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "TSM",
+      "shares": 3.145884,
+      "cost_basis": 340.75,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-07: rank 8 of 29, avg -4.6% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

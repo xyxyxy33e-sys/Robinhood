@@ -160,3 +160,9 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-04,LLY,sell,0.826111,1423.3600,1175.85,v3 daily reversal: exit,0.59
 2026-12-04,ORCL,buy,0.548533,97.4600,53.46,v3 daily reversal: resize,0.03
 2026-12-04,NVDA,buy,7.718171,138.6300,1069.97,v3 daily reversal: entry,0.53
+2026-12-07,AMZN,sell,4.281525,255.3100,1093.12,v3 daily reversal: exit,0.55
+2026-12-07,AAPL,sell,3.095173,349.4600,1081.64,v3 daily reversal: exit,0.54
+2026-12-07,NVDA,buy,0.475998,130.8200,62.27,v3 daily reversal: resize,0.03
+2026-12-07,NOW,buy,0.645625,83.4850,53.90,v3 daily reversal: resize,0.03
+2026-12-07,TSLA,buy,2.912302,368.0800,1071.96,v3 daily reversal: entry,0.54
+2026-12-07,TSM,buy,3.145884,340.7500,1071.96,v3 daily reversal: entry,0.54
