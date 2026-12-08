@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 141.85,
+  "cash": 199.22,
   "positions": [
     {
       "symbol": "COIN",
@@ -23,14 +23,6 @@
       "target_weight": 0.1225,
       "sector": "Software / Cloud",
       "thesis": "Reversal pick 2026-11-25: rank 5 of 29, avg -10.9% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "MSFT",
-      "shares": 2.394675,
-      "cost_basis": 485.5774,
-      "target_weight": 0.1225,
-      "sector": "Software",
-      "thesis": "Reversal pick 2026-11-30: rank 3 of 29, avg -2.4% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "NOW",
@@ -71,6 +63,14 @@
       "target_weight": 0.1225,
       "sector": "Semiconductors",
       "thesis": "Reversal pick 2026-12-07: rank 8 of 29, avg -4.6% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "VRT",
+      "shares": 6.058327,
+      "cost_basis": 178.82,
+      "target_weight": 0.1225,
+      "sector": "Datacenter Power",
+      "thesis": "Reversal pick 2026-12-08: rank 8 of 29, avg -5.1% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

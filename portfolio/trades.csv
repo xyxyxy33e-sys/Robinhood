@@ -166,3 +166,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-07,NOW,buy,0.645625,83.4850,53.90,v3 daily reversal: resize,0.03
 2026-12-07,TSLA,buy,2.912302,368.0800,1071.96,v3 daily reversal: entry,0.54
 2026-12-07,TSM,buy,3.145884,340.7500,1071.96,v3 daily reversal: entry,0.54
+2026-12-08,MSFT,sell,2.394675,476.8200,1141.83,v3 daily reversal: exit,0.57
+2026-12-08,VRT,buy,6.058327,178.8200,1083.35,v3 daily reversal: entry,0.54

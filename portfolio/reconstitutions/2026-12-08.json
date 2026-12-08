@@ -1,0 +1,225 @@
+{
+  "effective": "2026-12-08",
+  "strategy": "v3 daily reversal",
+  "cash_target": 0.02,
+  "min_leg": 50.0,
+  "cost_bps": 5.0,
+  "targets": {
+    "NVDA": 0.1225,
+    "TSLA": 0.1225,
+    "ORCL": 0.1225,
+    "COIN": 0.1225,
+    "TSM": 0.1225,
+    "CRM": 0.1225,
+    "NOW": 0.1225,
+    "VRT": 0.1225
+  },
+  "meta": {
+    "VRT": {
+      "sector": "Datacenter Power",
+      "thesis": "Reversal pick 2026-12-08: rank 8 of 29, avg -5.1% over 4-8 sessions. Held while in the 12 most oversold."
+    }
+  },
+  "ranking": [
+    {
+      "symbol": "NVDA",
+      "score": -14.733,
+      "r5": -17.183,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "TSLA",
+      "score": -10.641,
+      "r5": -14.217,
+      "sector": "Autos / Energy"
+    },
+    {
+      "symbol": "ORCL",
+      "score": -9.607,
+      "r5": -10.958,
+      "sector": "Software / Cloud"
+    },
+    {
+      "symbol": "COIN",
+      "score": -7.312,
+      "r5": -10.018,
+      "sector": "Crypto / Brokerage"
+    },
+    {
+      "symbol": "TSM",
+      "score": -6.58,
+      "r5": -10.689,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "CRM",
+      "score": -6.029,
+      "r5": -5.76,
+      "sector": "Software"
+    },
+    {
+      "symbol": "NOW",
+      "score": -5.57,
+      "r5": -4.885,
+      "sector": "Software"
+    },
+    {
+      "symbol": "VRT",
+      "score": -5.055,
+      "r5": -11.811,
+      "sector": "Datacenter Power"
+    },
+    {
+      "symbol": "AMD",
+      "score": -3.719,
+      "r5": -9.68,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "AVGO",
+      "score": -3.424,
+      "r5": -8.842,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "JPM",
+      "score": -3.364,
+      "r5": -3.939,
+      "sector": "Financials"
+    },
+    {
+      "symbol": "NFLX",
+      "score": -1.948,
+      "r5": -2.573,
+      "sector": "Streaming"
+    },
+    {
+      "symbol": "MSFT",
+      "score": -1.532,
+      "r5": 0.261,
+      "sector": "Software"
+    },
+    {
+      "symbol": "HOOD",
+      "score": -1.363,
+      "r5": -6.159,
+      "sector": "Brokerage"
+    },
+    {
+      "symbol": "MU",
+      "score": -1.336,
+      "r5": -9.153,
+      "sector": "Memory"
+    },
+    {
+      "symbol": "GOOGL",
+      "score": -0.683,
+      "r5": -5.152,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "AAPL",
+      "score": 0.077,
+      "r5": 0.803,
+      "sector": "Consumer Hardware"
+    },
+    {
+      "symbol": "XOM",
+      "score": 1.041,
+      "r5": 0.345,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "AMZN",
+      "score": 1.182,
+      "r5": -1.261,
+      "sector": "Consumer / Cloud"
+    },
+    {
+      "symbol": "LLY",
+      "score": 2.078,
+      "r5": 3.242,
+      "sector": "Pharmaceuticals"
+    },
+    {
+      "symbol": "V",
+      "score": 2.093,
+      "r5": 2.846,
+      "sector": "Payments"
+    },
+    {
+      "symbol": "UNH",
+      "score": 2.585,
+      "r5": 3.128,
+      "sector": "Managed Care"
+    },
+    {
+      "symbol": "META",
+      "score": 4.304,
+      "r5": 1.9,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "ANET",
+      "score": 6.113,
+      "r5": -1.211,
+      "sector": "Networking"
+    },
+    {
+      "symbol": "PLTR",
+      "score": 6.289,
+      "r5": 2.048,
+      "sector": "Software"
+    },
+    {
+      "symbol": "APP",
+      "score": 6.495,
+      "r5": 1.213,
+      "sector": "Ad Tech"
+    },
+    {
+      "symbol": "SHOP",
+      "score": 8.513,
+      "r5": 7.055,
+      "sector": "E-commerce"
+    },
+    {
+      "symbol": "CRWD",
+      "score": 13.706,
+      "r5": 10.41,
+      "sector": "Cybersecurity"
+    },
+    {
+      "symbol": "NET",
+      "score": 19.978,
+      "r5": 13.032,
+      "sector": "Cloud / Edge"
+    }
+  ],
+  "executed": {
+    "date": "2026-12-08",
+    "nav": 8843.64,
+    "trades": [
+      {
+        "date": "2026-12-08",
+        "symbol": "MSFT",
+        "side": "sell",
+        "shares": "2.394675",
+        "price": "476.8200",
+        "notional": "1141.83",
+        "cost": "0.57",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-12-08",
+        "symbol": "VRT",
+        "side": "buy",
+        "shares": "6.058327",
+        "price": "178.8200",
+        "notional": "1083.35",
+        "cost": "0.54",
+        "reason": "v3 daily reversal: entry"
+      }
+    ]
+  }
+}
