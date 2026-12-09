@@ -6,16 +6,8 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 199.22,
+  "cash": 186.44,
   "positions": [
-    {
-      "symbol": "COIN",
-      "shares": 11.31945,
-      "cost_basis": 125.8736,
-      "target_weight": 0.1225,
-      "sector": "Crypto / Brokerage",
-      "thesis": "Reversal pick 2026-11-10: rank 4 of 29, avg -10.4% over 4-8 sessions. Held while in the 12 most oversold."
-    },
     {
       "symbol": "ORCL",
       "shares": 10.97858,
@@ -34,8 +26,8 @@
     },
     {
       "symbol": "CRM",
-      "shares": 5.908319,
-      "cost_basis": 192.08,
+      "shares": 6.24993,
+      "cost_basis": 191.1333,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."
@@ -50,8 +42,8 @@
     },
     {
       "symbol": "TSLA",
-      "shares": 2.912302,
-      "cost_basis": 368.08,
+      "shares": 3.129424,
+      "cost_basis": 366.7576,
       "target_weight": 0.1225,
       "sector": "Autos / Energy",
       "thesis": "Reversal pick 2026-12-07: rank 4 of 29, avg -8.0% over 4-8 sessions. Held while in the 12 most oversold."
@@ -71,6 +63,14 @@
       "target_weight": 0.1225,
       "sector": "Datacenter Power",
       "thesis": "Reversal pick 2026-12-08: rank 8 of 29, avg -5.1% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "AVGO",
+      "shares": 3.451618,
+      "cost_basis": 316.44,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-09: rank 8 of 29, avg -4.7% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,
