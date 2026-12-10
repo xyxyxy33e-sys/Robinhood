@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 186.44,
+  "cash": 242.0,
   "positions": [
     {
       "symbol": "ORCL",
@@ -65,12 +65,12 @@
       "thesis": "Reversal pick 2026-12-08: rank 8 of 29, avg -5.1% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
-      "symbol": "AVGO",
-      "shares": 3.451618,
-      "cost_basis": 316.44,
+      "symbol": "AMD",
+      "shares": 2.593484,
+      "cost_basis": 407.02,
       "target_weight": 0.1225,
       "sector": "Semiconductors",
-      "thesis": "Reversal pick 2026-12-09: rank 8 of 29, avg -4.7% over 4-8 sessions. Held while in the 12 most oversold."
+      "thesis": "Reversal pick 2026-12-10: rank 5 of 29, avg -10.9% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

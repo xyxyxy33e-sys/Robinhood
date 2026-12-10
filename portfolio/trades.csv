@@ -172,3 +172,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-09,TSLA,buy,0.217122,349.0200,75.78,v3 daily reversal: resize,0.04
 2026-12-09,CRM,buy,0.341611,174.7600,59.70,v3 daily reversal: resize,0.03
 2026-12-09,AVGO,buy,3.451618,316.4400,1092.23,v3 daily reversal: entry,0.55
+2026-12-10,AVGO,sell,3.451618,322.2400,1112.25,v3 daily reversal: exit,0.56
+2026-12-10,AMD,buy,2.593484,407.0200,1055.60,v3 daily reversal: entry,0.53
