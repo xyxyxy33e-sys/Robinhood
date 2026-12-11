@@ -174,3 +174,6 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-09,AVGO,buy,3.451618,316.4400,1092.23,v3 daily reversal: entry,0.55
 2026-12-10,AVGO,sell,3.451618,322.2400,1112.25,v3 daily reversal: exit,0.56
 2026-12-10,AMD,buy,2.593484,407.0200,1055.60,v3 daily reversal: entry,0.53
+2026-12-11,ORCL,sell,10.978580,97.1700,1066.79,v3 daily reversal: exit,0.53
+2026-12-11,NOW,buy,1.134480,75.5500,85.71,v3 daily reversal: resize,0.04
+2026-12-11,NET,buy,3.413450,309.3000,1055.78,v3 daily reversal: entry,0.53
