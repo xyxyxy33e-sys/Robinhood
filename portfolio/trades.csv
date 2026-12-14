@@ -177,3 +177,4 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-11,ORCL,sell,10.978580,97.1700,1066.79,v3 daily reversal: exit,0.53
 2026-12-11,NOW,buy,1.134480,75.5500,85.71,v3 daily reversal: resize,0.04
 2026-12-11,NET,buy,3.413450,309.3000,1055.78,v3 daily reversal: entry,0.53
+2026-12-14,TSLA,sell,0.221696,362.4300,80.35,v3 daily reversal: resize,0.04

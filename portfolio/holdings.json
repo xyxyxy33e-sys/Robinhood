@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 166.2,
+  "cash": 246.51,
   "positions": [
     {
       "symbol": "NOW",
@@ -34,7 +34,7 @@
     },
     {
       "symbol": "TSLA",
-      "shares": 3.129424,
+      "shares": 2.907728,
       "cost_basis": 366.7576,
       "target_weight": 0.1225,
       "sector": "Autos / Energy",
