@@ -178,3 +178,12 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-11,NOW,buy,1.134480,75.5500,85.71,v3 daily reversal: resize,0.04
 2026-12-11,NET,buy,3.413450,309.3000,1055.78,v3 daily reversal: entry,0.53
 2026-12-14,TSLA,sell,0.221696,362.4300,80.35,v3 daily reversal: resize,0.04
+2026-12-15,TSLA,sell,2.907728,366.2400,1064.93,v3 daily reversal: exit,0.53
+2026-12-15,AMD,sell,2.593484,415.5900,1077.83,v3 daily reversal: exit,0.54
+2026-12-15,NET,sell,3.413450,343.6500,1173.03,v3 daily reversal: exit,0.59
+2026-12-15,NVDA,buy,0.693780,119.1300,82.65,v3 daily reversal: resize,0.04
+2026-12-15,CRM,buy,0.319208,161.1800,51.45,v3 daily reversal: resize,0.03
+2026-12-15,TSM,buy,0.189611,317.4400,60.19,v3 daily reversal: resize,0.03
+2026-12-15,CRWD,buy,4.568803,231.7500,1058.82,v3 daily reversal: entry,0.53
+2026-12-15,HOOD,buy,16.562177,63.9300,1058.82,v3 daily reversal: entry,0.53
+2026-12-15,XOM,buy,7.219555,146.6600,1058.82,v3 daily reversal: entry,0.53
