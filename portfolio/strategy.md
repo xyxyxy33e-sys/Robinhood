@@ -58,6 +58,14 @@ Two findings shaped the design:
   decided from ~15:50 prices. The 5 bp cost charge partly covers that gap.
 - **Turnover is high:** ~35% of the book per day in the backtest, roughly one or two names swapped daily.
 
+### Owner decision, 2026-12-14: keep v3 unchanged
+
+After the November drawdown, three options were put to the owner: a half-invested rule (50% exposure
+while the equal-weight universe is below its 20-day average, see `scripts/backtest_v4.py`), a pause,
+or an earnings-date filter. The owner chose to **keep v3 as is**. None of those changes is in effect.
+The −30%-from-peak stop in `CHECKIN.md` still applies. Revisit only if the owner asks or the stop
+triggers. State at the decision: NAV $8,602.80, −13.97% cumulative, −15.0% from the $10,122 peak.
+
 ---
 
 # v2 · Aggressive momentum (staged 2026-10-05, superseded before execution)
