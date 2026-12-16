@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 188.2,
+  "cash": 243.09,
   "positions": [
     {
       "symbol": "NOW",
@@ -33,22 +33,6 @@
       "thesis": "Reversal pick 2026-12-04: rank 3 of 29, avg -10.2% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
-      "symbol": "TSM",
-      "shares": 3.335495,
-      "cost_basis": 339.4249,
-      "target_weight": 0.1225,
-      "sector": "Semiconductors",
-      "thesis": "Reversal pick 2026-12-07: rank 8 of 29, avg -4.6% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "VRT",
-      "shares": 6.058327,
-      "cost_basis": 178.82,
-      "target_weight": 0.1225,
-      "sector": "Datacenter Power",
-      "thesis": "Reversal pick 2026-12-08: rank 8 of 29, avg -5.1% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
       "symbol": "CRWD",
       "shares": 4.568803,
       "cost_basis": 231.75,
@@ -71,6 +55,22 @@
       "target_weight": 0.1225,
       "sector": "Energy",
       "thesis": "Reversal pick 2026-12-15: rank 6 of 29, avg -9.7% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "COIN",
+      "shares": 12.426559,
+      "cost_basis": 86.6,
+      "target_weight": 0.1225,
+      "sector": "Crypto / Brokerage",
+      "thesis": "Reversal pick 2026-12-16: rank 1 of 29, avg -12.5% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 2.550881,
+      "cost_basis": 421.87,
+      "target_weight": 0.1225,
+      "sector": "Software",
+      "thesis": "Reversal pick 2026-12-16: rank 6 of 29, avg -7.6% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

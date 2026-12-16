@@ -187,3 +187,7 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-15,CRWD,buy,4.568803,231.7500,1058.82,v3 daily reversal: entry,0.53
 2026-12-15,HOOD,buy,16.562177,63.9300,1058.82,v3 daily reversal: entry,0.53
 2026-12-15,XOM,buy,7.219555,146.6600,1058.82,v3 daily reversal: entry,0.53
+2026-12-16,TSM,sell,3.335495,333.3899,1112.02,v3 daily reversal: exit,0.56
+2026-12-16,VRT,sell,6.058327,181.1299,1097.34,v3 daily reversal: exit,0.55
+2026-12-16,COIN,buy,12.426559,86.6000,1076.14,v3 daily reversal: entry,0.54
+2026-12-16,MSFT,buy,2.550881,421.8700,1076.14,v3 daily reversal: entry,0.54
