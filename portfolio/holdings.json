@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 243.09,
+  "cash": 248.9,
   "positions": [
     {
       "symbol": "NOW",
@@ -18,19 +18,11 @@
     },
     {
       "symbol": "CRM",
-      "shares": 6.569138,
-      "cost_basis": 189.6778,
+      "shares": 7.139993,
+      "cost_basis": 187.2466,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "NVDA",
-      "shares": 8.887949,
-      "cost_basis": 136.6896,
-      "target_weight": 0.1225,
-      "sector": "Semiconductors",
-      "thesis": "Reversal pick 2026-12-04: rank 3 of 29, avg -10.2% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "CRWD",
@@ -41,17 +33,9 @@
       "thesis": "Reversal pick 2026-12-15: rank 3 of 29, avg -9.9% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
-      "symbol": "HOOD",
-      "shares": 16.562177,
-      "cost_basis": 63.93,
-      "target_weight": 0.1225,
-      "sector": "Brokerage",
-      "thesis": "Reversal pick 2026-12-15: rank 4 of 29, avg -9.9% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
       "symbol": "XOM",
-      "shares": 7.219555,
-      "cost_basis": 146.66,
+      "shares": 7.574714,
+      "cost_basis": 146.8227,
       "target_weight": 0.1225,
       "sector": "Energy",
       "thesis": "Reversal pick 2026-12-15: rank 6 of 29, avg -9.7% over 4-8 sessions. Held while in the 12 most oversold."
@@ -71,6 +55,22 @@
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-16: rank 6 of 29, avg -7.6% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "LLY",
+      "shares": 0.857781,
+      "cost_basis": 1325.735,
+      "target_weight": 0.1225,
+      "sector": "Pharmaceuticals",
+      "thesis": "Reversal pick 2026-12-17: rank 4 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "AAPL",
+      "shares": 3.459501,
+      "cost_basis": 328.715,
+      "target_weight": 0.1225,
+      "sector": "Consumer Hardware",
+      "thesis": "Reversal pick 2026-12-17: rank 5 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

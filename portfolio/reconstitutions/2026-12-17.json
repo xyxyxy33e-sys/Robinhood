@@ -1,0 +1,269 @@
+{
+  "effective": "2026-12-17",
+  "strategy": "v3 daily reversal",
+  "cash_target": 0.02,
+  "min_leg": 50.0,
+  "cost_bps": 5.0,
+  "targets": {
+    "CRM": 0.1225,
+    "COIN": 0.1225,
+    "XOM": 0.1225,
+    "MSFT": 0.1225,
+    "NOW": 0.1225,
+    "CRWD": 0.1225,
+    "LLY": 0.1225,
+    "AAPL": 0.1225
+  },
+  "meta": {
+    "LLY": {
+      "sector": "Pharmaceuticals",
+      "thesis": "Reversal pick 2026-12-17: rank 4 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    "AAPL": {
+      "sector": "Consumer Hardware",
+      "thesis": "Reversal pick 2026-12-17: rank 5 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
+    }
+  },
+  "ranking": [
+    {
+      "symbol": "CRM",
+      "score": -8.562,
+      "r5": -5.985,
+      "sector": "Software"
+    },
+    {
+      "symbol": "COIN",
+      "score": -7.473,
+      "r5": -7.599,
+      "sector": "Crypto / Brokerage"
+    },
+    {
+      "symbol": "XOM",
+      "score": -6.31,
+      "r5": -6.757,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "LLY",
+      "score": -5.322,
+      "r5": -3.215,
+      "sector": "Pharmaceuticals"
+    },
+    {
+      "symbol": "AAPL",
+      "score": -5.285,
+      "r5": -3.713,
+      "sector": "Consumer Hardware"
+    },
+    {
+      "symbol": "MSFT",
+      "score": -3.3,
+      "r5": -0.401,
+      "sector": "Software"
+    },
+    {
+      "symbol": "NOW",
+      "score": -3.093,
+      "r5": -1.013,
+      "sector": "Software"
+    },
+    {
+      "symbol": "JPM",
+      "score": -2.607,
+      "r5": -0.754,
+      "sector": "Financials"
+    },
+    {
+      "symbol": "V",
+      "score": -2.33,
+      "r5": -1.481,
+      "sector": "Payments"
+    },
+    {
+      "symbol": "UNH",
+      "score": -1.201,
+      "r5": 0.905,
+      "sector": "Managed Care"
+    },
+    {
+      "symbol": "CRWD",
+      "score": -0.637,
+      "r5": 2.748,
+      "sector": "Cybersecurity"
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 0.352,
+      "r5": 2.942,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "NFLX",
+      "score": 0.748,
+      "r5": 0.817,
+      "sector": "Streaming"
+    },
+    {
+      "symbol": "AMZN",
+      "score": 1.885,
+      "r5": 3.89,
+      "sector": "Consumer / Cloud"
+    },
+    {
+      "symbol": "HOOD",
+      "score": 3.958,
+      "r5": 4.724,
+      "sector": "Brokerage"
+    },
+    {
+      "symbol": "APP",
+      "score": 5.163,
+      "r5": 2.725,
+      "sector": "Ad Tech"
+    },
+    {
+      "symbol": "TSLA",
+      "score": 5.773,
+      "r5": 8.114,
+      "sector": "Autos / Energy"
+    },
+    {
+      "symbol": "NET",
+      "score": 6.461,
+      "r5": 10.737,
+      "sector": "Cloud / Edge"
+    },
+    {
+      "symbol": "TSM",
+      "score": 6.658,
+      "r5": 10.124,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "META",
+      "score": 6.709,
+      "r5": 8.388,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "NVDA",
+      "score": 6.77,
+      "r5": 9.927,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "PLTR",
+      "score": 6.935,
+      "r5": 7.746,
+      "sector": "Software"
+    },
+    {
+      "symbol": "VRT",
+      "score": 8.078,
+      "r5": 11.644,
+      "sector": "Datacenter Power"
+    },
+    {
+      "symbol": "SHOP",
+      "score": 9.818,
+      "r5": 13.966,
+      "sector": "E-commerce"
+    },
+    {
+      "symbol": "ANET",
+      "score": 14.836,
+      "r5": 16.867,
+      "sector": "Networking"
+    },
+    {
+      "symbol": "AMD",
+      "score": 20.106,
+      "r5": 24.633,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "AVGO",
+      "score": 20.929,
+      "r5": 20.733,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "MU",
+      "score": 21.871,
+      "r5": 21.655,
+      "sector": "Memory"
+    },
+    {
+      "symbol": "ORCL",
+      "score": 23.718,
+      "r5": 23.96,
+      "sector": "Software / Cloud"
+    }
+  ],
+  "executed": {
+    "date": "2026-12-17",
+    "nav": 9283.19,
+    "trades": [
+      {
+        "date": "2026-12-17",
+        "symbol": "NVDA",
+        "side": "sell",
+        "shares": "8.887949",
+        "price": "137.9700",
+        "notional": "1226.27",
+        "cost": "0.61",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "HOOD",
+        "side": "sell",
+        "shares": "16.562177",
+        "price": "72.4900",
+        "notional": "1200.59",
+        "cost": "0.60",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "CRM",
+        "side": "buy",
+        "shares": "0.570855",
+        "price": "159.2700",
+        "notional": "90.92",
+        "cost": "0.05",
+        "reason": "v3 daily reversal: resize"
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "XOM",
+        "side": "buy",
+        "shares": "0.355159",
+        "price": "150.1300",
+        "notional": "53.32",
+        "cost": "0.03",
+        "reason": "v3 daily reversal: resize"
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "LLY",
+        "side": "buy",
+        "shares": "0.857781",
+        "price": "1325.7350",
+        "notional": "1137.19",
+        "cost": "0.57",
+        "reason": "v3 daily reversal: entry"
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "AAPL",
+        "side": "buy",
+        "shares": "3.459501",
+        "price": "328.7150",
+        "notional": "1137.19",
+        "cost": "0.57",
+        "reason": "v3 daily reversal: entry"
+      }
+    ]
+  }
+}

@@ -191,3 +191,9 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-16,VRT,sell,6.058327,181.1299,1097.34,v3 daily reversal: exit,0.55
 2026-12-16,COIN,buy,12.426559,86.6000,1076.14,v3 daily reversal: entry,0.54
 2026-12-16,MSFT,buy,2.550881,421.8700,1076.14,v3 daily reversal: entry,0.54
+2026-12-17,NVDA,sell,8.887949,137.9700,1226.27,v3 daily reversal: exit,0.61
+2026-12-17,HOOD,sell,16.562177,72.4900,1200.59,v3 daily reversal: exit,0.60
+2026-12-17,CRM,buy,0.570855,159.2700,90.92,v3 daily reversal: resize,0.05
+2026-12-17,XOM,buy,0.355159,150.1300,53.32,v3 daily reversal: resize,0.03
+2026-12-17,LLY,buy,0.857781,1325.7350,1137.19,v3 daily reversal: entry,0.57
+2026-12-17,AAPL,buy,3.459501,328.7150,1137.19,v3 daily reversal: entry,0.57
