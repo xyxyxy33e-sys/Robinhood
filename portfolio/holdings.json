@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 248.9,
+  "cash": 257.35,
   "positions": [
     {
       "symbol": "NOW",
@@ -23,14 +23,6 @@
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "CRWD",
-      "shares": 4.568803,
-      "cost_basis": 231.75,
-      "target_weight": 0.1225,
-      "sector": "Cybersecurity",
-      "thesis": "Reversal pick 2026-12-15: rank 3 of 29, avg -9.9% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "XOM",
@@ -71,6 +63,14 @@
       "target_weight": 0.1225,
       "sector": "Consumer Hardware",
       "thesis": "Reversal pick 2026-12-17: rank 5 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "V",
+      "shares": 2.700278,
+      "cost_basis": 428.13,
+      "target_weight": 0.1225,
+      "sector": "Payments",
+      "thesis": "Reversal pick 2026-12-18: rank 7 of 29, avg -1.1% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,
