@@ -6,20 +6,20 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 257.35,
+  "cash": 137.56,
   "positions": [
     {
       "symbol": "NOW",
-      "shares": 13.974632,
-      "cost_basis": 89.0757,
+      "shares": 14.806555,
+      "cost_basis": 88.4851,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-11-30: rank 7 of 29, avg +0.4% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
       "symbol": "CRM",
-      "shares": 7.139993,
-      "cost_basis": 187.2466,
+      "shares": 7.490067,
+      "cost_basis": 185.7539,
       "target_weight": 0.1225,
       "sector": "Software",
       "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."

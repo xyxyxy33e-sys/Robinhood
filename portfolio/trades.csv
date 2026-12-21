@@ -199,3 +199,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-17,AAPL,buy,3.459501,328.7150,1137.19,v3 daily reversal: entry,0.57
 2026-12-18,CRWD,sell,4.568803,255.1400,1165.68,v3 daily reversal: exit,0.58
 2026-12-18,V,buy,2.700278,428.1300,1156.07,v3 daily reversal: entry,0.58
+2026-12-21,CRM,buy,0.350074,155.3100,54.37,v3 daily reversal: resize,0.03
+2026-12-21,NOW,buy,0.831923,78.5650,65.36,v3 daily reversal: resize,0.03
