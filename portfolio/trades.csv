@@ -201,3 +201,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-18,V,buy,2.700278,428.1300,1156.07,v3 daily reversal: entry,0.58
 2026-12-21,CRM,buy,0.350074,155.3100,54.37,v3 daily reversal: resize,0.03
 2026-12-21,NOW,buy,0.831923,78.5650,65.36,v3 daily reversal: resize,0.03
+2026-12-22,MSFT,sell,2.550881,458.9000,1170.60,v3 daily reversal: exit,0.59
+2026-12-22,UNH,buy,3.396570,344.1560,1168.95,v3 daily reversal: entry,0.58

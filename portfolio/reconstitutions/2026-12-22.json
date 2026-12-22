@@ -1,0 +1,225 @@
+{
+  "effective": "2026-12-22",
+  "strategy": "v3 daily reversal",
+  "cash_target": 0.02,
+  "min_leg": 50.0,
+  "cost_bps": 5.0,
+  "targets": {
+    "CRM": 0.1225,
+    "LLY": 0.1225,
+    "NOW": 0.1225,
+    "AAPL": 0.1225,
+    "V": 0.1225,
+    "COIN": 0.1225,
+    "XOM": 0.1225,
+    "UNH": 0.1225
+  },
+  "meta": {
+    "UNH": {
+      "sector": "Managed Care",
+      "thesis": "Reversal pick 2026-12-22: rank 3 of 29, avg +1.0% over 4-8 sessions. Held while in the 12 most oversold."
+    }
+  },
+  "ranking": [
+    {
+      "symbol": "CRM",
+      "score": -5.208,
+      "r5": -4.039,
+      "sector": "Software"
+    },
+    {
+      "symbol": "LLY",
+      "score": -2.524,
+      "r5": -1.915,
+      "sector": "Pharmaceuticals"
+    },
+    {
+      "symbol": "UNH",
+      "score": 0.99,
+      "r5": 1.901,
+      "sector": "Managed Care"
+    },
+    {
+      "symbol": "NOW",
+      "score": 2.039,
+      "r5": 2.077,
+      "sector": "Software"
+    },
+    {
+      "symbol": "AAPL",
+      "score": 2.514,
+      "r5": 4.264,
+      "sector": "Consumer Hardware"
+    },
+    {
+      "symbol": "V",
+      "score": 3.25,
+      "r5": 5.163,
+      "sector": "Payments"
+    },
+    {
+      "symbol": "MU",
+      "score": 3.38,
+      "r5": 4.056,
+      "sector": "Memory"
+    },
+    {
+      "symbol": "COIN",
+      "score": 3.669,
+      "r5": 7.568,
+      "sector": "Crypto / Brokerage"
+    },
+    {
+      "symbol": "JPM",
+      "score": 3.753,
+      "r5": 5.859,
+      "sector": "Financials"
+    },
+    {
+      "symbol": "XOM",
+      "score": 4.783,
+      "r5": 8.203,
+      "sector": "Energy"
+    },
+    {
+      "symbol": "VRT",
+      "score": 5.368,
+      "r5": 7.995,
+      "sector": "Datacenter Power"
+    },
+    {
+      "symbol": "NFLX",
+      "score": 5.613,
+      "r5": 7.976,
+      "sector": "Streaming"
+    },
+    {
+      "symbol": "TSM",
+      "score": 6.57,
+      "r5": 9.348,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "MSFT",
+      "score": 6.588,
+      "r5": 8.664,
+      "sector": "Software"
+    },
+    {
+      "symbol": "GOOGL",
+      "score": 8.547,
+      "r5": 10.48,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "AMZN",
+      "score": 8.577,
+      "r5": 8.75,
+      "sector": "Consumer / Cloud"
+    },
+    {
+      "symbol": "NVDA",
+      "score": 9.089,
+      "r5": 13.246,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "SHOP",
+      "score": 9.119,
+      "r5": 4.47,
+      "sector": "E-commerce"
+    },
+    {
+      "symbol": "CRWD",
+      "score": 9.25,
+      "r5": 9.364,
+      "sector": "Cybersecurity"
+    },
+    {
+      "symbol": "TSLA",
+      "score": 9.713,
+      "r5": 7.132,
+      "sector": "Autos / Energy"
+    },
+    {
+      "symbol": "META",
+      "score": 9.917,
+      "r5": 11.306,
+      "sector": "Internet Services"
+    },
+    {
+      "symbol": "AVGO",
+      "score": 12.491,
+      "r5": 11.132,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "AMD",
+      "score": 13.099,
+      "r5": 14.418,
+      "sector": "Semiconductors"
+    },
+    {
+      "symbol": "APP",
+      "score": 13.178,
+      "r5": 15.124,
+      "sector": "Ad Tech"
+    },
+    {
+      "symbol": "HOOD",
+      "score": 13.598,
+      "r5": 17.801,
+      "sector": "Brokerage"
+    },
+    {
+      "symbol": "PLTR",
+      "score": 14.671,
+      "r5": 15.622,
+      "sector": "Software"
+    },
+    {
+      "symbol": "ORCL",
+      "score": 15.385,
+      "r5": 8.934,
+      "sector": "Software / Cloud"
+    },
+    {
+      "symbol": "ANET",
+      "score": 17.813,
+      "r5": 18.795,
+      "sector": "Networking"
+    },
+    {
+      "symbol": "NET",
+      "score": 18.389,
+      "r5": 13.013,
+      "sector": "Cloud / Edge"
+    }
+  ],
+  "executed": {
+    "date": "2026-12-22",
+    "nav": 9542.46,
+    "trades": [
+      {
+        "date": "2026-12-22",
+        "symbol": "MSFT",
+        "side": "sell",
+        "shares": "2.550881",
+        "price": "458.9000",
+        "notional": "1170.60",
+        "cost": "0.59",
+        "reason": "v3 daily reversal: exit"
+      },
+      {
+        "date": "2026-12-22",
+        "symbol": "UNH",
+        "side": "buy",
+        "shares": "3.396570",
+        "price": "344.1560",
+        "notional": "1168.95",
+        "cost": "0.58",
+        "reason": "v3 daily reversal: entry"
+      }
+    ]
+  }
+}
