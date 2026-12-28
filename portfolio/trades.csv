@@ -207,3 +207,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-24,COIN,sell,12.426559,101.6700,1263.41,v3 daily reversal: exit,0.63
 2026-12-24,MU,buy,1.566095,760.8800,1191.61,v3 daily reversal: entry,0.60
 2026-12-24,VRT,buy,6.419102,185.6350,1191.61,v3 daily reversal: entry,0.60
+2026-12-28,V,sell,2.700278,446.9700,1206.94,v3 daily reversal: exit,0.60
+2026-12-28,ORCL,buy,10.103152,117.6900,1189.04,v3 daily reversal: entry,0.59
