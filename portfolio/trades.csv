@@ -209,3 +209,8 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-24,VRT,buy,6.419102,185.6350,1191.61,v3 daily reversal: entry,0.60
 2026-12-28,V,sell,2.700278,446.9700,1206.94,v3 daily reversal: exit,0.60
 2026-12-28,ORCL,buy,10.103152,117.6900,1189.04,v3 daily reversal: entry,0.59
+2026-12-29,AAPL,sell,3.459501,343.4100,1188.03,v3 daily reversal: exit,0.59
+2026-12-29,UNH,sell,3.396570,353.9000,1202.05,v3 daily reversal: exit,0.60
+2026-12-29,MU,buy,0.086559,712.3500,61.66,v3 daily reversal: resize,0.03
+2026-12-29,AMD,buy,2.467740,477.0600,1177.26,v3 daily reversal: entry,0.59
+2026-12-29,TSM,buy,3.436754,342.5500,1177.26,v3 daily reversal: entry,0.59

@@ -6,7 +6,7 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 245.89,
+  "cash": 217.39,
   "positions": [
     {
       "symbol": "NOW",
@@ -33,25 +33,9 @@
       "thesis": "Reversal pick 2026-12-17: rank 4 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
     },
     {
-      "symbol": "AAPL",
-      "shares": 3.459501,
-      "cost_basis": 328.715,
-      "target_weight": 0.1225,
-      "sector": "Consumer Hardware",
-      "thesis": "Reversal pick 2026-12-17: rank 5 of 29, avg -5.3% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
-      "symbol": "UNH",
-      "shares": 3.39657,
-      "cost_basis": 344.156,
-      "target_weight": 0.1225,
-      "sector": "Managed Care",
-      "thesis": "Reversal pick 2026-12-22: rank 3 of 29, avg +1.0% over 4-8 sessions. Held while in the 12 most oversold."
-    },
-    {
       "symbol": "MU",
-      "shares": 1.566095,
-      "cost_basis": 760.88,
+      "shares": 1.652654,
+      "cost_basis": 758.338,
       "target_weight": 0.1225,
       "sector": "Memory",
       "thesis": "Reversal pick 2026-12-24: rank 1 of 29, avg -3.4% over 4-8 sessions. Held while in the 12 most oversold."
@@ -71,6 +55,22 @@
       "target_weight": 0.1225,
       "sector": "Software / Cloud",
       "thesis": "Reversal pick 2026-12-28: rank 3 of 29, avg +1.2% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "AMD",
+      "shares": 2.46774,
+      "cost_basis": 477.06,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-29: rank 2 of 29, avg -2.6% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "TSM",
+      "shares": 3.436754,
+      "cost_basis": 342.55,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-29: rank 5 of 29, avg -2.1% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,
