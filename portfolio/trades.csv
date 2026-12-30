@@ -214,3 +214,7 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-29,MU,buy,0.086559,712.3500,61.66,v3 daily reversal: resize,0.03
 2026-12-29,AMD,buy,2.467740,477.0600,1177.26,v3 daily reversal: entry,0.59
 2026-12-29,TSM,buy,3.436754,342.5500,1177.26,v3 daily reversal: entry,0.59
+2026-12-30,NOW,sell,14.806555,81.0000,1199.33,v3 daily reversal: exit,0.60
+2026-12-30,LLY,sell,0.857781,1339.6200,1149.10,v3 daily reversal: exit,0.57
+2026-12-30,HOOD,buy,16.584140,70.2400,1164.87,v3 daily reversal: entry,0.58
+2026-12-30,COIN,buy,12.485209,93.3000,1164.87,v3 daily reversal: entry,0.58
