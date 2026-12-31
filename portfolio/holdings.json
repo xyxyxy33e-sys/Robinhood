@@ -6,16 +6,8 @@
   "inception_capital": 10000.0,
   "benchmark": "none (SPY shown for reference)",
   "trading_mode": "paper",
-  "cash": 233.75,
+  "cash": 222.94,
   "positions": [
-    {
-      "symbol": "CRM",
-      "shares": 7.490067,
-      "cost_basis": 185.7539,
-      "target_weight": 0.1225,
-      "sector": "Software",
-      "thesis": "Reversal pick 2026-12-02: rank 5 of 29, avg +2.3% over 4-8 sessions. Held while in the 12 most oversold."
-    },
     {
       "symbol": "MU",
       "shares": 1.652654,
@@ -71,6 +63,14 @@
       "target_weight": 0.1225,
       "sector": "Crypto / Brokerage",
       "thesis": "Reversal pick 2026-12-30: rank 7 of 29, avg -2.5% over 4-8 sessions. Held while in the 12 most oversold."
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 8.551491,
+      "cost_basis": 134.78,
+      "target_weight": 0.1225,
+      "sector": "Semiconductors",
+      "thesis": "Reversal pick 2026-12-31: rank 6 of 29, avg -3.7% over 4-8 sessions. Held while in the 12 most oversold."
     }
   ],
   "strategy_version": 3,

@@ -218,3 +218,5 @@ date,symbol,side,shares,price,notional,reason,cost
 2026-12-30,LLY,sell,0.857781,1339.6200,1149.10,v3 daily reversal: exit,0.57
 2026-12-30,HOOD,buy,16.584140,70.2400,1164.87,v3 daily reversal: entry,0.58
 2026-12-30,COIN,buy,12.485209,93.3000,1164.87,v3 daily reversal: entry,0.58
+2026-12-31,CRM,sell,7.490067,152.5900,1142.91,v3 daily reversal: exit,0.57
+2026-12-31,NVDA,buy,8.551491,134.7800,1152.57,v3 daily reversal: entry,0.58
